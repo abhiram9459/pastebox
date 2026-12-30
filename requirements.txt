@@ -1,0 +1,4 @@
+chess
+pillow
+python-dotenv
+google-generativeai
